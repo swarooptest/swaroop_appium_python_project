@@ -1,0 +1,976 @@
+Image Details:
+Page 1 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 1 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 1 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 1 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 1 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 2 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 2 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 2 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 2 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 2 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 3 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 3 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 3 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 3 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 3 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 4 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 4 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 4 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 4 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 4 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 5 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 5 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 5 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 5 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 5 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 6 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 6 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 6 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 6 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 6 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 7 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 7 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 7 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 7 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 7 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 8 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 8 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 8 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 8 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 8 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 9 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 9 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 9 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 9 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 9 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 10 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 10 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 10 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 10 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 10 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 11 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 11 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 11 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 11 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 11 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 12 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 12 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 12 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 12 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 12 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 13 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 13 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 13 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 13 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 13 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 14 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 14 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 14 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 14 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 14 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 15 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 15 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 15 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 15 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 15 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 16 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 16 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 16 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 16 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 16 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 17 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 17 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 17 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 17 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 17 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 18 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 18 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 18 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 18 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 18 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 19 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 19 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 19 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 19 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 19 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 20 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 20 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 20 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 20 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 20 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 21 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 21 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 21 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 21 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 21 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 22 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 22 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 22 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 22 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 22 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 23 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 23 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 23 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 23 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 23 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 24 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 24 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 24 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 24 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 24 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 25 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 25 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 25 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 25 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 25 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 26 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 26 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 26 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 26 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 26 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 27 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 27 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 27 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 27 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 27 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 28 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 28 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 28 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 28 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 28 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 29 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 29 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 29 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 29 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 29 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 30 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 30 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 30 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 30 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 30 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 31 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 31 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 31 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 31 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 31 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 32 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 32 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 32 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 32 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 32 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 33 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 33 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 33 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 33 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 33 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 34 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 34 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 34 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 34 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 34 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 35 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 35 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 35 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 35 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 35 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 36 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 36 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 36 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 36 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 36 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 37 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 37 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 37 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 37 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 37 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 38 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 38 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 38 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 38 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2550][1056,2646]
+
+Page 38 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
+Page 39 - Image 1:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [96,2552][192,2648]
+
+Page 39 - Image 2:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [384,2552][480,2648]
+
+Page 39 - Image 3:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [672,2552][768,2648]
+
+Page 39 - Image 4:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [960,2552][1056,2648]
+
+Page 39 - Image 5:
+  Resource ID: com.toi.reader.activities:id/bottom_bar_icon
+  Content Desc: null
+  Bounds: [1248,2552][1344,2648]
+
